@@ -25,8 +25,8 @@ students = {
     "Mary": [70, 73, 68]
 }
 for name, scores in students.items():
-    # print(student_report(name, scores))
-    highest_average = 0
+    print(student_report(name, scores))
+ highest_average = 0
 top_student = ""
 for name, scores in students.items():
     average = student_average(scores)
