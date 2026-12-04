@@ -12,7 +12,7 @@ The projects cover different areas of programming, including problem-solving, ap
 - Ship - It is a business partner evaluation to check if your potential business partner is eligible to be your partner
 - Game - It is a rock, paper scissors terminal game
 - ATM - it is just a rough atm machine terminal work
-- **Tic-Tac-Toe** – A two-player game built with Python and it is not completed yet.
+- Tic-Tac-Toe – A two-player game built with Python and it is not completed yet.
 
 ## About
 
